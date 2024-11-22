@@ -1,3 +1,7 @@
-Welcome to the fcapi wiki!
+# Welcome to the fcapi wiki!
 
-Documentation is already in the repo: [documentation.md](https://github.com/mnesarco/fcapi/blob/main/docs/documentation.md)
+## fpo API
+[documentation.md](https://github.com/mnesarco/fcapi/blob/main/docs/documentation.md)
+
+## ui API
+[ui-documentation.md](https://github.com/mnesarco/fcapi/blob/main/docs/ui-documentation.md)
